@@ -2,12 +2,12 @@
 
 Full Stack Developer in Ankara. I work on a business news site (Next.js, TypeScript) and a restaurant ERP (C#, .NET MAUI), and build websites with admin panels for small businesses. I share what I learn along the way on [sheymacodding](https://www.instagram.com/sheymacodding/), my coding page on Instagram.
 
-[LinkedIn](https://www.linkedin.com/in/seymakelleci) · [Instagram](https://www.instagram.com/sheymacodding/) · [Medium](https://medium.com/@seyma.kelleciii) · [Portfolyo](https://seymakelleci.com)
+[LinkedIn](https://www.linkedin.com/in/seymakelleci) · [Instagram](https://www.instagram.com/sheymacodding/) · [Medium](https://medium.com/@seyma.kelleciii) · [Portfolio](https://seymakelleci.com)
 
 ## Work
 
-- **[NextBusiness](https://github.com/symkllci/nextbusiness)** (since October 2026) publishes business news and audio bulletins every morning. In a team of three I build the web frontend: the audio player, live API pages, sign-up and login, email subscription and saved articles.
-- **[Leosoft ERP](https://github.com/symkllci/leosoft-erp)** (since June 2026) is a modular ERP for restaurants. I work on the finance, sales and CRM screens of the desktop client, and on severance pay calculations in the HR module.
+- **[NextBusiness](https://github.com/symkllci/nextbusiness)** publishes business news and audio bulletins every morning. Since October 2026 I have been building its web frontend in a team of three: the audio player, live API pages, sign-up and login, email subscription and saved articles.
+- **[Leosoft ERP](https://github.com/symkllci/leosoft-erp)** is a modular ERP for restaurants. Since June 2026 I have been working on the finance, sales and CRM screens of the desktop client, and on severance pay calculations in the HR module.
 
 ## Projects
 
