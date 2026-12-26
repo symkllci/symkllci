@@ -2,7 +2,7 @@
 
 Full Stack Developer in Ankara. I work on a business news site (Next.js, TypeScript) and a restaurant ERP (C#, .NET MAUI), and build websites with admin panels for small businesses. I share what I learn along the way on [sheymacodding](https://www.instagram.com/sheymacodding/), my coding page on Instagram.
 
-[LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [Instagram](https://www.instagram.com/sheymacodding/) · [Medium](https://medium.com/@seyma.kelleciii) · [Portfolio](https://seymakelleci.com)
+[LinkedIn](https://www.linkedin.com/in/seymakelleci) · [Instagram](https://www.instagram.com/sheymacodding/) · [Medium](https://medium.com/@seyma.kelleciii) · [Portfolyo](https://seymakelleci.com)
 
 ## Work
 
