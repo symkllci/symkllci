@@ -1,44 +1,44 @@
 # Şeyma Kelleci
 
-Full Stack Developer in Ankara. I work on a business news site (Next.js, TypeScript) and a restaurant ERP (C#, .NET MAUI), and build websites with admin panels for small businesses. I share what I learn along the way on [sheymacodding](https://www.instagram.com/sheymacodding/), my coding page on Instagram.
+Ankara'da yaşayan bir Full Stack Developer'ım. Bir iş haberleri sitesinde (Next.js, TypeScript) ve bir restoran ERP'sinde (C#, .NET MAUI) çalışıyor, küçük işletmeler için yönetim panelli web siteleri geliştiriyorum. Bu yolda öğrendiklerimi Instagram'daki yazılım sayfam [sheymacodding](https://www.instagram.com/sheymacodding/)'de paylaşıyorum.
 
-[LinkedIn](https://www.linkedin.com/in/seymakelleci) · [Instagram](https://www.instagram.com/sheymacodding/) · [Medium](https://medium.com/@seyma.kelleciii) · [Portfolio](https://seymakelleci.com)
+[LinkedIn](https://www.linkedin.com/in/seymakelleci) · [Instagram](https://www.instagram.com/sheymacodding/) · [Medium](https://medium.com/@seyma.kelleciii) · [Portfolyo](https://seymakelleci.com)
 
-## Work
+## Çalıştığım işler
 
-- **[NextBusiness](https://github.com/symkllci/nextbusiness)** publishes business news and audio bulletins every morning. Since October 2026 I have been building its web frontend in a team of three: the audio player, live API pages, sign-up and login, email subscription and saved articles.
-- **[Leosoft ERP](https://github.com/symkllci/leosoft-erp)** is a modular ERP for restaurants. Since June 2026 I have been working on the finance, sales and CRM screens of the desktop client, and on severance pay calculations in the HR module.
+- **[NextBusiness](https://github.com/symkllci/nextbusiness)** her sabah sesli bültenler ve iş haberleri yayınlıyor. Ekim 2026'dan beri üç kişilik ekipte sitenin ön yüzünü geliştiriyorum: ses oynatıcısı, canlı API sayfaları, kayıt ve giriş, e-posta aboneliği ve kayıtlı haberler.
+- **[Leosoft ERP](https://github.com/symkllci/leosoft-erp)** restoranlar için modüler bir ERP. Haziran 2026'dan beri masaüstü uygulamasının finans, satış ve CRM ekranlarında ve İK modülündeki tazminat hesaplarında çalışıyorum.
 
-## Projects
+## Projeler
 
-| Project | What it is | Built with | Live |
+| Proje | Nedir? | Teknolojiler | Canlı |
 |---|---|---|---|
-| [arekocluk](https://github.com/symkllci/arekocluk) | Website and admin panel for an exam coach, who publishes blog posts, announcements and camps without touching code. | ASP.NET Core, SQL Server | [Site](https://arekocluk.com) |
-| [ozet-transfer](https://github.com/symkllci/ozet-transfer) | Turkish and English site for a VIP transfer company. The booking form turns trip details into a ready WhatsApp message. | ASP.NET Core, Bootstrap | [Site](https://www.ozetgroup.com) |
-| [portfolio](https://github.com/symkllci/portfolio) | My own site with a custom admin panel. Contact messages reach me on Telegram and by email. | ASP.NET Core, SQL Server | [Site](https://seymakelleci.com) |
-| [SheymaBlog](https://github.com/symkllci/WebCraft-Bitirme-Projesi-Blog-Project) | Blog app with accounts, where only the author can edit or delete a post. | React, Node.js, Express | — |
-| [product-catalog](https://github.com/symkllci/WebCraft-Mini-Urun-Katalogu) | Product list with search, category filter and sorting. | React, Context API | [Demo](https://webcraft-mini-urun-katalogu.vercel.app) |
-| [mini-quiz](https://github.com/symkllci/WebCraft-MiniQuiz) | Timed quiz on JavaScript, HTML and CSS where faster answers earn more points. | JavaScript | [Demo](https://symkllci.github.io/WebCraft-MiniQuiz/) |
+| [arekocluk](https://github.com/symkllci/arekocluk) | Bir sınav koçu için web sitesi ve yönetim paneli. Koç; blog yazılarını, duyuruları ve kampları koda dokunmadan yayınlıyor. | ASP.NET Core, SQL Server | [Site](https://arekocluk.com) |
+| [ozet-transfer](https://github.com/symkllci/ozet-transfer) | VIP transfer şirketi için Türkçe ve İngilizce site. Rezervasyon formu, yolculuk bilgilerini hazır bir WhatsApp mesajına çeviriyor. | ASP.NET Core, Bootstrap | [Site](https://www.ozetgroup.com) |
+| [portfolio](https://github.com/symkllci/portfolio) | Kendi yönetim paneli olan kişisel sitem. İletişim mesajları bana Telegram ve e-posta ile ulaşıyor. | ASP.NET Core, SQL Server | [Site](https://seymakelleci.com) |
+| [SheymaBlog](https://github.com/symkllci/WebCraft-Bitirme-Projesi-Blog-Project) | Üyelikli blog uygulaması. Bir yazıyı yalnızca yazarı düzenleyebiliyor veya silebiliyor. | React, Node.js, Express | — |
+| [Ürün Kataloğu](https://github.com/symkllci/WebCraft-Mini-Urun-Katalogu) | Arama, kategori filtresi ve sıralama özellikli ürün listesi. | React, Context API | [Demo](https://webcraft-mini-urun-katalogu.vercel.app) |
+| [Mini Quiz](https://github.com/symkllci/WebCraft-MiniQuiz) | JavaScript, HTML ve CSS üzerine süreli quiz. Hızlı cevap daha çok puan kazandırıyor. | JavaScript | [Demo](https://symkllci.github.io/WebCraft-MiniQuiz/) |
 
-## Open source
+## Açık kaynak
 
-- **[turkce-asr-ozel-isim #4](https://github.com/mustafayusufaksoy/turkce-asr-ozel-isim/pull/4)** (merged): Wikidata IDs for 4 people, photo license details for 3 of them, and 2 tests for the new fields.
+- **[turkce-asr-ozel-isim #4](https://github.com/mustafayusufaksoy/turkce-asr-ozel-isim/pull/4)** (birleşti): 4 kişi için Wikidata kimliği, bunların 3'ü için fotoğraf lisans bilgisi ve yeni alanlar için 2 test ekledim.
 
-## How these came about
+## Nasıl ortaya çıktılar?
 
-- **NextBusiness** began in October as Klip Dergi, a site of entrepreneurs' interview clips. In December it became a daily audio bulletin, so the site was redesigned and connected to a live API.
-- **arekocluk** started with a coach who had no website and ran everything by hand. Its cover images did not show up in WhatsApp previews, so the site now converts them to JPEG.
-- **ozet-transfer** came from a company whose customers wanted a price quickly. Instead of a long form, everything leads to WhatsApp.
-- **portfolio** was my way to go through every step without a ready-made theme. After launch the CAPTCHA kept failing on shared hosting, so I rebuilt it to work without sessions.
-- **turkce-asr-ozel-isim** connects to Klip Dergi. I started with the people who appeared in both.
+- **NextBusiness**, Ekim'de girişimcilerin röportaj kliplerini toplayan Klip Dergi olarak başladı. Aralık'ta günlük sesli bültene dönüştü; site yeniden tasarlandı ve canlı API'ye bağlandı.
+- **arekocluk**, web sitesi olmayan ve her işi elle yürüten bir koçla başladı. Kapak görselleri WhatsApp önizlemesinde çıkmıyordu, site artık onları JPEG'e çeviriyor.
+- **ozet-transfer**, müşterileri hızlıca fiyat almak isteyen bir şirket için yapıldı. Uzun bir form yerine her şey WhatsApp'a yönleniyor.
+- **portfolio**'da hazır tema kullanmadım, her adımı kendim yaşamak istedim. Yayından sonra CAPTCHA paylaşımlı hostingde bozulunca onu oturumsuz çalışacak şekilde yeniden yaptım.
+- **turkce-asr-ozel-isim** katkım Klip Dergi'ye dayanıyor. İkisinde de yer alan kişilerden başladım.
 
-## Technologies
+## Teknolojiler
 
-| Area | Technologies |
+| Alan | Teknolojiler |
 |---|---|
-| Languages | C#, TypeScript, JavaScript, SQL |
+| Diller | C#, TypeScript, JavaScript, SQL |
 | Backend | ASP.NET Core MVC, Entity Framework Core, MediatR, Node.js |
-| Frontend | Next.js, React, Tailwind CSS, Bootstrap, HTML, CSS |
-| Desktop | .NET MAUI |
-| Database | SQL Server, PostgreSQL |
-| Tools | Git, GitHub Actions, Docker, Firebase Auth, Jira |
+| Ön yüz | Next.js, React, Tailwind CSS, Bootstrap, HTML, CSS |
+| Masaüstü | .NET MAUI |
+| Veritabanı | SQL Server, PostgreSQL |
+| Araçlar | Git, GitHub Actions, Docker, Firebase Auth, Jira |
